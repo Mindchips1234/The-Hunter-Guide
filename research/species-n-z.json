@@ -558,6 +558,50 @@
       }
     ]
   },
+  "Pere David's Deer": {
+    "name": "Pere David's Deer",
+    "latin": "Elaphurus davidianus",
+    "class": 6,
+    "difficulty": null,
+    "maxLevel": null,
+    "maxWeightKg": null,
+    "weightRangeKg": [
+      null,
+      null
+    ],
+    "trophy": {
+      "bronze": null,
+      "silver": null,
+      "gold": null,
+      "diamond": null,
+      "max": null
+    },
+    "reserves": [
+      "Goodnight Ranch"
+    ],
+    "furs": null,
+    "greatOne": false,
+    "integrityAmmo": null,
+    "about": "Class 6 deer, new with the Texas Hunting Reserve. Found in: Goodnight Ranch.",
+    "notes": "New in the Texas Hunting Reserve (8 Dec 2026). Class from TacMaps (its class codes match the game's for all 13 returning Goodnight Ranch species). Difficulty, max level, weights, trophy scores and furs were not published at launch; fill them in from cotwguide or the Steam trophy chart when they appear.",
+    "sources": [
+      {
+        "url": "https://callofthewild.thehunter.com/en/news/texas-hunting-reserve-full-species-list",
+        "title": "Official: Texas Hunting Reserve full species list",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cotw.tictactical.co.uk/hotspot-map/goodnight-ranch",
+        "title": "TacMaps: Goodnight Ranch (species classes; map data not yet published)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/P%C3%A8re_David%27s_deer",
+        "title": "Wikipedia: Père David's deer",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
   "Plains Bison": {
     "name": "Plains Bison",
     "latin": "Bison bison bison",
@@ -2060,6 +2104,55 @@
         "url": "https://gameslikefinder.com/article/thehunter-call-of-the-wild-rare-fur-types-list/",
         "title": "theHunter: Call of the Wild Rare Fur Types List (gameslikefinder, updated 2026-06-24)",
         "accessed": "2026-10-12"
+      }
+    ]
+  },
+  "Scimitar Horned Oryx": {
+    "name": "Scimitar Horned Oryx",
+    "latin": "Oryx dammah",
+    "class": 6,
+    "difficulty": null,
+    "maxLevel": null,
+    "maxWeightKg": null,
+    "weightRangeKg": [
+      null,
+      null
+    ],
+    "trophy": {
+      "bronze": null,
+      "silver": null,
+      "gold": null,
+      "diamond": null,
+      "max": null
+    },
+    "reserves": [
+      "Goodnight Ranch"
+    ],
+    "furs": null,
+    "greatOne": false,
+    "integrityAmmo": null,
+    "about": "Class 6 antelope, new with the Texas Hunting Reserve, and the game's newest Great One. Found in: Goodnight Ranch.",
+    "notes": "New in the Texas Hunting Reserve (8 Dec 2026). Class from TacMaps (its class codes match the game's for all 13 returning Goodnight Ranch species). Difficulty, max level, weights, trophy scores and furs were not published at launch; fill them in from cotwguide or the Steam trophy chart when they appear. Its Great One came in Patch 9.4.",
+    "sources": [
+      {
+        "url": "https://callofthewild.thehunter.com/en/news/texas-hunting-reserve-full-species-list",
+        "title": "Official: Texas Hunting Reserve full species list",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cotw.tictactical.co.uk/hotspot-map/goodnight-ranch",
+        "title": "TacMaps: Goodnight Ranch (species classes; map data not yet published)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Scimitar_oryx",
+        "title": "Wikipedia: Scimitar oryx",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://callofthewild.thehunter.com/en/news/patch-notes-9-4",
+        "title": "Patch 9.4 Notes - theHunter: Call of the Wild",
+        "accessed": "2026-12-08"
       }
     ]
   },

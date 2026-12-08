@@ -26,7 +26,7 @@ PHOTO_QUERY = {
     'Blacktail Deer': 'Odocoileus hemionus columbianus', 'Eastern Wild Turkey': 'Meleagris gallopavo silvestris',
     'Rio Grande Turkey': 'Meleagris gallopavo intermedia', 'Roosevelt Elk': 'Cervus canadensis roosevelti',
     'Red Grouse': 'Lagopus lagopus scotica', 'Raccoon Dog': 'Nyctereutes procyonoides', 'Javan Rusa': 'Rusa timorensis',
-    'Iberian Mouflon': 'Ovis gmelini', 'Wild Haggis': None,
+    'Iberian Mouflon': 'Ovis gmelini', 'Wild Haggis': None, 'Ankole Watusi': None,
 }
 GUIDES = ['great-ones', 'weapons', 'skills', 'missions', 'collectibles', 'mechanics', 'callers']
 

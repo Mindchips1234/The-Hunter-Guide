@@ -126,7 +126,7 @@
       "accessed": "2026-10-12"
     }
   ],
-  "notes": "19 reserves. Base game: Hirschfelden Hunting Reserve and Layton Lake District (2017-02-16). All others are paid DLC; release dates are Steam release dates. sizeKm2 is null for all reserves because no official size is published. Species names follow cotwguide.com spelling.",
+  "notes": "20 reserves. Base game: Hirschfelden Hunting Reserve and Layton Lake District (2017-02-16). All others are paid DLC; release dates are Steam release dates. sizeKm2 is null for all reserves because no official size is published. Species names follow cotwguide.com spelling.",
   "reserves": [
     {
       "name": "Hirschfelden Hunting Reserve",
@@ -1017,6 +1017,59 @@
           "url": "https://store.steampowered.com/search/results/?term=theHunter%20Call%20of%20the%20Wild%20reserve&category1=21&count=100&infinite=1",
           "title": "Steam store search: theHunter: Call of the Wild reserve DLC (release dates)",
           "accessed": "2026-10-12"
+        }
+      ]
+    },
+    {
+      "name": "Goodnight Ranch",
+      "slug": "goodnight",
+      "region": "Texas",
+      "country": "United States",
+      "biome": "Four biomes: deep canyons, wide meadows, rolling plains and rugged hills.",
+      "sizeKm2": null,
+      "released": "2026-12-08",
+      "dlc": true,
+      "dlcName": "Texas Hunting Reserve",
+      "about": "The Texas reserve (16 species, 3 new): an abandoned family ranch you restore as you hunt, with the most antlered and horned animals of any reserve. Adds a Scimitar Horned Oryx Great One.",
+      "species": [
+        "Ankole Watusi",
+        "Axis Deer",
+        "Barasingha",
+        "Blackbuck",
+        "Desert Bighorn Sheep",
+        "Fallow Deer",
+        "Nilgai",
+        "Pere David's Deer",
+        "Plains Bison",
+        "Pronghorn",
+        "Rio Grande Turkey",
+        "Rocky Mountain Elk",
+        "Sambar",
+        "Scimitar Horned Oryx",
+        "Whitetail Deer",
+        "Wild Hog"
+      ],
+      "notes": "Sold as 'Texas Hunting Reserve' (Steam app 5164050), $11.99. Rocky Mountain Elk and Wild Hog were remastered for it. No official reserve size published. Need zone times and map data were not published at launch.",
+      "sources": [
+        {
+          "url": "https://callofthewild.thehunter.com/en/news/texas-hunting-reserve-full-species-list",
+          "title": "Official: Texas Hunting Reserve full species list",
+          "accessed": "2026-12-08"
+        },
+        {
+          "url": "https://store.steampowered.com/news/app/518790/view/688648770285472327",
+          "title": "Steam news: Texas Hunting Reserve | Full Species Reveal (24 Nov 2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "url": "https://store.steampowered.com/news/app/518790/view/688650038741568831",
+          "title": "Steam news: Texas Hunting Reserve is out now! (8 Dec 2026)",
+          "accessed": "2026-12-08"
+        },
+        {
+          "url": "https://completexbox.co.uk/news/thehunter-call-of-the-wild-heads-to-the-lone-star-state-with-texas-hunting-reserve-on-december-8/",
+          "title": "Complete Xbox: Texas Hunting Reserve on December 8 (biomes, price)",
+          "accessed": "2026-12-08"
         }
       ]
     }

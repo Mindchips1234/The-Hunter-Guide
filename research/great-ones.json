@@ -603,6 +603,37 @@
      "accessed": "2026-10-12"
     }
    ]
+  },
+  {
+   "species": "Scimitar Horned Oryx",
+   "reserves": [
+    "Goodnight Ranch"
+   ],
+   "furs": [],
+   "furVariantCount": null,
+   "dateAdded": "2026-12-08",
+   "difficulty": "10 - Fabled",
+   "normalMaxLevel": null,
+   "howToSpawn": "Not officially documented. Great Ones are Fabled (level 10) males that appear as an extremely rare respawn when animals of that species are harvested on a reserve where the species lives. The 'grind' is to harvest very large numbers of the species' males (usually the highest-level males you see) on one reserve, often with herd management (keep a herd stacked with high-level males, avoid filling low-level slots). Player reports range from roughly 600 to 8,000+ kills per Great One; others report pure luck. The developers have said that a population reset does not affect Great One progress, which implies hidden per-species progress is tracked, but no kill count, trophy-rating threshold or spawn percentage has been published.",
+   "maxScore": null,
+   "notes": "Patch 9.4 (notes dated 7 Dec 2026, live 8 Dec 2026 with the Texas Hunting Reserve): the Scimitar Horned Oryx Great One debuts with the Texas reserve, as very rare Fabled animals. No furs or scores published. The same notes say an Elk Great One is planned for February 2027, after the elk remasters.",
+   "sources": [
+    {
+     "url": "https://callofthewild.thehunter.com/en/news/patch-notes-9-4",
+     "title": "Patch 9.4 Notes - theHunter: Call of the Wild",
+     "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://store.steampowered.com/news/app/518790/view/688650038741567795",
+     "title": "Steam news: Patch Notes | Patch 9.4 (7 Dec 2026)",
+     "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://store.steampowered.com/news/app/518790/view/688650038741568831",
+     "title": "Steam news: Texas Hunting Reserve is out now! (8 Dec 2026)",
+     "accessed": "2026-12-08"
+    }
+   ]
   }
  ],
  "notGreatOnes": [
