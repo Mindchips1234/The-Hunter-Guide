@@ -1,6 +1,6 @@
-# The Hunter Guide 0.7.3
+# The Hunter Guide 0.8.0
 
-A fan-made, offline-ready field guide for *theHunter: Call of the Wild*, made by Vanderholst Studios. It covers all 19 reserves (up to Intisuyu, June 2026), 128 species with their classes, trophy scores, fur types and need zones, the 14 Great Ones, 74 weapons and 103 kinds of ammo, every skill and perk, and about 470 missions and the known collectibles, a real photo of almost every animal, and a log for every harvest.
+A fan-made, offline-ready field guide for *theHunter: Call of the Wild*, made by Vanderholst Studios. It covers all 20 reserves (up to Goodnight Ranch, Texas, December 2026), 131 species with their classes, trophy scores, fur types and need zones, the 15 Great Ones, 74 weapons and 103 kinds of ammo, every skill and perk, and about 470 missions and the known collectibles, a real photo of almost every animal, and a log for every harvest.
 
 This is the starting build. It is modelled on [The Angler Guide](https://github.com/Mindchips1234/The-Angler-Guide), restyled with a hunter's orange design (Barlow fonts, medal colours, need zone bars).
 
@@ -55,12 +55,13 @@ Edit or replace the files in `research/`, then run `python3 tools/build-data.py`
 
 - **Logo:** by Serena Da Silva. The intro shows the full logo; app icons and the favicon use a crop of the scope circle because the lettering is unreadable at icon sizes.
 - **Pictures:** real wildlife photos, not in-game pictures. Wild Haggis (fictional) has none. Reserve maps: Intisuyu's outposts and lookouts have no names yet. Need zone areas are community-mapped; exact zones differ between saves. 5 photos are CC BY-NC, so they must be replaced if the app is ever sold.
-- **Missions:** about 470 listed. Full or nearly full for Hirschfelden, Layton Lake, Cuatro Colinas, Emerald Coast, Askiy Ridge, Intisuyu and Vurhonga (3 of its arcs). Partial for Medved-Taiga, Yukon Valley, Silver Ridge Peaks, Te Awaroa, New England, Sundarpatan and Tòrr nan Sìthean; 29 of those only have an unofficial translation of the Japanese name. None yet for Rancho del Arroyo, Mississippi Acres, Revontuli Coast or Salzwiesen. No XP or cash rewards anywhere.
+- **Missions:** about 470 listed. Full or nearly full for Hirschfelden, Layton Lake, Cuatro Colinas, Emerald Coast, Askiy Ridge, Intisuyu and Vurhonga (3 of its arcs). Partial for Medved-Taiga, Yukon Valley, Silver Ridge Peaks, Te Awaroa, New England, Sundarpatan and Tòrr nan Sìthean; 29 of those only have an unofficial translation of the Japanese name. None yet for Rancho del Arroyo, Mississippi Acres, Revontuli Coast, Salzwiesen or Goodnight Ranch. No XP or cash rewards anywhere.
 - **Collectibles:** pick-ups only exist in Hirschfelden, Layton Lake, Medved-Taiga and Vurhonga (plus Parque Fernando's challenge targets); the rest list their achievements. Salzwiesen, Askiy Ridge, Tòrr nan Sìthean and Intisuyu are unconfirmed.
 - **Trophy scores:** the bronze threshold is not published, so anything under silver is shown as bronze. Bird and crocodilian scores are on their own in-game scale (hundreds for many ducks); they were checked against the Steam trophy chart. The bighorn sheep maximum is blank because scoring changed in the Snowfall Update.
 - **Callers:** 70 of 128 animals have a known caller or scent; the rest show none.
 - **Collectibles:** all 107 named items have a location hint with map coordinates where the guide gives them (some list many spots under one name).
-- **Great Ones:** how many kills it takes is player-reported, not official. Fur names are missing for the Jaguar and Taruca.
+- **Great Ones:** how many kills it takes is player-reported, not official. Fur names are missing for the Jaguar, Taruca and Scimitar Horned Oryx.
+- **Goodnight Ranch (Texas, added 8 Dec 2026):** species list, classes and the Scimitar Horned Oryx Great One are in. Not published yet at launch, so still missing: the three new animals' difficulty, max level, weights, trophy scores, furs and photos; need zone times for every Goodnight Ranch animal (so What's moving? and the planner show nothing there yet); the reserve map; missions and collectibles. The Patch 9.4 remasters of Wild Hog, Rocky Mountain Elk and Roosevelt Elk are visual, and no stat changes were published.
 - **Skills:** effects are paraphrased from community sources and some per-level effects are missing.
 
 ## Releasing

@@ -150,6 +150,50 @@
       "https://gameslikefinder.com/article/thehunter-call-of-the-wild-rare-fur-types-list/"
     ]
   },
+  "Ankole Watusi": {
+    "name": "Ankole Watusi",
+    "latin": "Bos taurus",
+    "class": 8,
+    "difficulty": null,
+    "maxLevel": null,
+    "maxWeightKg": null,
+    "weightRangeKg": [
+      null,
+      null
+    ],
+    "trophy": {
+      "bronze": null,
+      "silver": null,
+      "gold": null,
+      "diamond": null,
+      "max": null
+    },
+    "reserves": [
+      "Goodnight Ranch"
+    ],
+    "furs": null,
+    "greatOne": false,
+    "integrityAmmo": null,
+    "about": "Class 8 animal, new with the Texas Hunting Reserve. Found in: Goodnight Ranch.",
+    "notes": "New in the Texas Hunting Reserve (8 Dec 2026). Class from TacMaps (its class codes match the game's for all 13 returning Goodnight Ranch species). Difficulty, max level, weights, trophy scores and furs were not published at launch; fill them in from cotwguide or the Steam trophy chart when they appear. Ankole-Watusi is a domestic cattle breed, so the latin name is the species Bos taurus; no live photo search, because a Bos taurus search would show ordinary cattle.",
+    "sources": [
+      {
+        "url": "https://callofthewild.thehunter.com/en/news/texas-hunting-reserve-full-species-list",
+        "title": "Official: Texas Hunting Reserve full species list",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://cotw.tictactical.co.uk/hotspot-map/goodnight-ranch",
+        "title": "TacMaps: Goodnight Ranch (species classes; map data not yet published)",
+        "accessed": "2026-12-08"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ankole-Watusi",
+        "title": "Wikipedia: Ankole-Watusi",
+        "accessed": "2026-12-08"
+      }
+    ]
+  },
   "Antelope Jackrabbit": {
     "name": "Antelope Jackrabbit",
     "latin": "Lepus alleni",

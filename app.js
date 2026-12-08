@@ -3,7 +3,7 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const store={get(k,d){try{return localStorage.getItem('hg1.'+k)||d}catch(e){return d}},set(k,v){try{localStorage.setItem('hg1.'+k,v)}catch(e){}}};
 const jget=(k,d)=>{try{const v=JSON.parse(store.get(k,''));return v==null?d:v}catch(e){return d}},jset=(k,v)=>store.set(k,JSON.stringify(v));
-const APP_VERSION='0.7.3',reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const APP_VERSION='0.8.0',reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let unit=store.get('unit','metric'),clock=store.get('clock','24'),R=null,lastSp=null,built=null,scrollRv=0;
 const home=$('#home'),rv=$('#rv'),fv=$('#fv'),lv=$('#lv'),gv=$('#gv'),back=$('#back'),sel=$('#rsel');
 const haptic=(ms=10)=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(e){}};
@@ -260,6 +260,7 @@ async function initMap(){
   let d=null;try{d=await guide('maps')}catch(e){}
   if(M.slug!==slug||!$('#rmVp'))return;
   M.map=d&&d.maps&&d.maps[slug]||null;
+  if(d&&d.maps&&!M.map){['#rmap','#rmLayers','#rmAdd','.rmBar'].forEach(q=>{const e=$(q,$('#mapCard'));if(e)e.style.display='none'});$('#rmNote').textContent='No map for this reserve yet. It will be added once a map is published.';return}
   $('#rmNote').innerHTML=(M.map?`Map picture by Jan Stehno (<a href="https://github.com/janstehno/cotw-companion" target="_blank" rel="noopener">COTW Companion</a>, GPL-3.0), with its stands and need zone areas. ${M.map.source?`Place names from ${srcLink(M.map.source,'Nucta Ox (Steam guide)')}.`:'No place names are published for this reserve yet.'} `:'The map could not be loaded. ')
     +'Need zones are where each animal usually feeds, drinks and rests; bright ones match the planner time. Exact spots differ between saves, so mark your own hotspots too. They stay on this device and go in your backup.'
     +(MAPS[r.slug]?` Community map: <a href="https://wand.com/maps/thehunter-call-of-the-wild/${MAPS[r.slug]}" target="_blank" rel="noopener">wand.com ↗</a>`:'');
@@ -369,7 +370,7 @@ function spPage(s){
   const tiers=['Common','Uncommon','Rare','Very Rare','Mission','Great One'],furs=d.furs||[];
   const furHtml=furs.length?[...new Set([...tiers.filter(x=>furs.some(f=>f.rarity===x)),...furs.map(f=>f.rarity)])].map(x=>`<div class="tier">${esc(x||'Other')}</div>`+furs.filter(f=>f.rarity===x).map(f=>`<span class="tag r-${esc(String(x||'').replace(/\s/g,''))}">${esc(f.name)}</span>`).join('')).join(''):'<div class="mutedBox">Not listed yet.</div>';
   const zt=k=>(z&&z[k]&&z[k].length)?mergeRanges(z[k]).map(r=>r.split('-').map(hm).join('–')).join(', '):'—';
-  fv.innerHTML=`<div class="hero"><div class="eyebrow">Class ${esc(d.class)} · ${esc(d.difficulty||'')}</div><h1>${esc(s)}</h1>${d.latin?`<p class="latin">${esc(d.latin)}</p>`:''}
+  fv.innerHTML=`<div class="hero"><div class="eyebrow">Class ${esc(d.class)}${d.difficulty?' · '+esc(d.difficulty):''}</div><h1>${esc(s)}</h1>${d.latin?`<p class="latin">${esc(d.latin)}</p>`:''}
     <div class="facts"><div class="fact"><small>Max level</small><strong>${esc(d.maxLevel??'–')}</strong></div><div class="fact"><small>Max weight</small><strong>${kgfmt(d.maxWeightKg)}</strong></div><div class="fact"><small>Great One</small><strong>${d.greatOne?'Yes':'No'}</strong></div></div>
     <div class="anTools"><button class="toolAction primary" id="logThisTop">＋ Log a harvest</button>${d.greatOne?`<button class="toolAction" id="goGuide">Great One guide →</button>`:''}<button class="toolAction" id="ammoGuide">Ammo for this animal →</button></div><div id="fbest" class="note"></div></div>
   <div class="detailgrid section"><div>
